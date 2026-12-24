@@ -1,0 +1,28 @@
+Bill of Materials - Basic Dual Interface PCB Assembly
+
+# Ref     Val        Package                           Mfr. Part Number            Digikey Part Number
+
+C1        47uF 35V   TantalC_SizeD_EIA-7343_Reflow
+C2        220uF 16V  TantalC_SizeD_EIA-7343_Reflow
+L1        22uH       Neosid_Inductor_SM-NE30_SMD1210   Taiyo Yuden CBC3225T220KR   587-3067-1-ND
+P1        20-Pin     Molex Mircofit 3mm R/A Male       Molex 0430452000            WM4726-ND
+P2        3-Pin      Header Connector .100 R/A         Molex 0705530002            WM4901-ND or Similar
+P3        3-Pin      Header Connector .100 R/A         Molex 0705530002            WM4901-ND or Similar
+P4        2-Pin      Header Pins .100
+P5        24-Pin     Molex Microfit 3mm Vert Male      Molex 0430452427            WM10732-ND
+P6        20-Pin     Molex Mircofit 3mm R/A Male       Molex 0430452000            WM4726-ND
+Q1        2N7002     SOT-23
+Q2        2N7002     SOT-23
+Q3        2N7002     SOT-23
+Q4        2N7002     SOT-23
+R1        4.7k       R_0603_HandSoldering
+R2        100k       R_0603_HandSoldering
+R3        4.7k       R_0603_HandSoldering
+R4        4.7k       R_0603_HandSoldering
+R5        4.7k       R_0603_HandSoldering
+R6        4.7k       R_0603_HandSoldering
+R7        100k       R_0603_HandSoldering
+R8        4.7k       R_0603_HandSoldering
+R9        4.7k       R_0603_HandSoldering
+R10       4.7k       R_0603_HandSoldering
+

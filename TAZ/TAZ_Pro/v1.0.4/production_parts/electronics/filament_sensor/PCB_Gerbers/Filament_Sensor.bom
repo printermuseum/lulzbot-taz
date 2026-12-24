@@ -1,0 +1,9 @@
+Bill of Materials - Filament Sensor
+
+# Ref     Val         		Package                           Mfr. Part Number	Digikey Part Number
+
+C1        0.47uF 50V 		0603
+P1        3-Pin      		Header Connector .100 R/A         Molex 0705530002	WM4901-ND or Similar
+R1        10k         		0603
+U1        AH3365Q-SA-7		SOT-23                            AH3365Q-SA-7		AH3365Q-SA-7DICT-ND
+
