@@ -1,0 +1,84 @@
+\select@language {english}
+\addvspace {10pt}
+\addvspace {10pt}
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Locate the four Y axis bolts}}{14}
+\contentsline {figure}{\numberline {1.2}{\ignorespaces Remove the four Y axis bolts}}{15}
+\contentsline {figure}{\numberline {1.3}{\ignorespaces Locate the four Y axis mounts on the frame}}{16}
+\contentsline {figure}{\numberline {1.4}{\ignorespaces Screw in and tighten the four Y axis bolts}}{16}
+\contentsline {figure}{\numberline {1.5}{\ignorespaces Connect the two connectors found at the rear of the Y axis}}{17}
+\contentsline {figure}{\numberline {1.6}{\ignorespaces Connect the two connectors on the left of the print bed}}{18}
+\contentsline {figure}{\numberline {1.7}{\ignorespaces Locate the two zip ties found in the bag with the manual}}{18}
+\contentsline {figure}{\numberline {1.8}{\ignorespaces Tightly wrap the zip ties around the bed wires and through the strain relief slot}}{19}
+\contentsline {figure}{\numberline {1.9}{\ignorespaces Power supply and USB receptacles}}{20}
+\contentsline {figure}{\numberline {1.10}{\ignorespaces Power supply}}{21}
+\contentsline {figure}{\numberline {1.11}{\ignorespaces 12V DC Power supply plug and receptacle}}{21}
+\contentsline {figure}{\numberline {1.12}{\ignorespaces The power supply plug correctly plugged in}}{22}
+\contentsline {figure}{\numberline {1.13}{\ignorespaces Filament Guide}}{23}
+\contentsline {figure}{\numberline {1.14}{\ignorespaces Filament Guide Setting}}{23}
+\contentsline {figure}{\numberline {1.15}{\ignorespaces Axes movement directions}}{24}
+\contentsline {figure}{\numberline {1.16}{\ignorespaces End stop locations}}{25}
+\addvspace {10pt}
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Slic3r application, STL to Gcode generator}}{29}
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Printrun application for 3D printer control}}{31}
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Printrun controls}}{32}
+\contentsline {figure}{\numberline {2.4}{\ignorespaces Printrun viewer}}{34}
+\addvspace {10pt}
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Configuration Wizard: Welcome Screen}}{41}
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Configuration Wizard: Firmware Type}}{42}
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Configuration Wizard: Bed Size}}{43}
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Configuration Wizard: Nozzle Diameter}}{44}
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Configuration Wizard: Filament Diameter}}{45}
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Configuration Wizard: Extrusion Temperature}}{46}
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Configuration Wizard: Bed Temperature}}{47}
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Configuration Wizard: End}}{48}
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Simple Mode: Print Settings.}}{51}
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Creating a vase from a solid model.}}{52}
+\contentsline {figure}{\numberline {3.11}{\ignorespaces An example of support material.}}{53}
+\contentsline {figure}{\numberline {3.12}{\ignorespaces An example of brim.}}{54}
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Simple Mode: Filament Settings.}}{55}
+\contentsline {figure}{\numberline {3.14}{\ignorespaces Simple Mode: Printer Settings.}}{57}
+\contentsline {figure}{\numberline {3.15}{\ignorespaces Shapesmith online CAD tool.}}{61}
+\contentsline {figure}{\numberline {3.16}{\ignorespaces Plater}}{62}
+\contentsline {figure}{\numberline {3.17}{\ignorespaces Minimug model.}}{63}
+\contentsline {figure}{\numberline {3.18}{\ignorespaces STL file loaded.}}{63}
+\contentsline {figure}{\numberline {3.19}{\ignorespaces FreeCAD part repair.}}{65}
+\contentsline {figure}{\numberline {3.20}{\ignorespaces Expert mode speed options.}}{67}
+\contentsline {figure}{\numberline {3.21}{\ignorespaces Infill pattern settings.}}{69}
+\contentsline {figure}{\numberline {3.22}{\ignorespaces Infill pattern: Line (344.51mm / 5m:20s)}}{69}
+\contentsline {figure}{\numberline {3.23}{\ignorespaces Infill pattern: Rectilinear (350.57mm / 5m:23s)}}{69}
+\contentsline {figure}{\numberline {3.24}{\ignorespaces Infill pattern: Concentric (351.80mm / 5m:30s)}}{70}
+\contentsline {figure}{\numberline {3.25}{\ignorespaces Infill pattern: Honeycomb (362.73mm / 5m:39s)}}{70}
+\contentsline {figure}{\numberline {3.26}{\ignorespaces Infill pattern: Hilbert Curve (332.82mm / 5m:28s)}}{70}
+\contentsline {figure}{\numberline {3.27}{\ignorespaces Infill pattern: Archimedean Chords (333.66mm / 5m:27s)}}{70}
+\contentsline {figure}{\numberline {3.28}{\ignorespaces Infill pattern: Octagram Spiral (318.63mm / 5m:15s)}}{71}
+\contentsline {figure}{\numberline {3.29}{\ignorespaces Infill pattern comparison in a complex object. Left to Right: honeycomb, line}}{71}
+\contentsline {figure}{\numberline {3.30}{\ignorespaces Infill patterns at varying densities. Left to Right: 20\%,40\%,60\%,80\%. Top to Bottom: Honeycomb, Concentric, Line, Rectilinear, Hilbert Curve, Archimedean Chords, Octagram Spiral}}{72}
+\contentsline {figure}{\numberline {3.31}{\ignorespaces Infill advanced settings.}}{73}
+\contentsline {figure}{\numberline {3.32}{\ignorespaces Retraction settings.}}{74}
+\contentsline {figure}{\numberline {3.33}{\ignorespaces Skirt settings.}}{76}
+\contentsline {figure}{\numberline {3.34}{\ignorespaces Cooling strategy.}}{77}
+\contentsline {figure}{\numberline {3.35}{\ignorespaces Cooling advanced settings.}}{79}
+\contentsline {figure}{\numberline {3.36}{\ignorespaces Support structure options.}}{80}
+\contentsline {figure}{\numberline {3.37}{\ignorespaces Minimug model, tilted 45\IeC {\textdegree }.}}{81}
+\contentsline {figure}{\numberline {3.38}{\ignorespaces Support infill pattern: Rectilinear}}{81}
+\contentsline {figure}{\numberline {3.39}{\ignorespaces Support infill pattern: Rectilinear Grid}}{81}
+\contentsline {figure}{\numberline {3.40}{\ignorespaces Support infill pattern: Honeycomb}}{82}
+\contentsline {figure}{\numberline {3.41}{\ignorespaces Example of pattern angle rotated 45\IeC {\textdegree }.}}{82}
+\contentsline {figure}{\numberline {3.42}{\ignorespaces Saving a profile.}}{84}
+\contentsline {figure}{\numberline {3.43}{\ignorespaces Deleting a profile.}}{84}
+\addvspace {10pt}
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Filament spool mount parts}}{88}
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Filament spool mount front}}{89}
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Filament spool mount back}}{89}
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Filament run through the guide}}{90}
+\addvspace {10pt}
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Extruder idler release}}{92}
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Extruder filament slot}}{93}
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Nozzle height}}{94}
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Z end stop trigger}}{94}
+\contentsline {figure}{\numberline {5.5}{\ignorespaces First layer adhesion}}{95}
+\addvspace {10pt}
+\addvspace {10pt}
+\addvspace {10pt}
+\addvspace {10pt}
+\addvspace {10pt}

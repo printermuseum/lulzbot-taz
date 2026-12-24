@@ -1,0 +1,28 @@
+\glossaryentry{End stops@ {\memgloterm{End stops}}{\memglodesc{Mechanical or optical switches that are used to mark the 3 home (zero) positions.}} {\memgloref{}}|memjustarg}{23}
+\glossaryentry{free/libre@ {\memgloterm{free/libre}}{\memglodesc{Free/Libre hardware and software can be thought of as "free as in free speech, not just free as in free beer", although most free/libre software is available for no cost. Libre hardware designs can be copied, modified and are usually available for download. Free/Libre software can be used in a similar fashion.}} {\memgloref{}}|memjustarg}{28}
+\glossaryentry{.gcode@ {\memgloterm{.gcode}}{\memglodesc{The file extension for G-Code files}} {\memgloref{}}|memjustarg}{28}
+\glossaryentry{GCODE@ {\memgloterm{GCODE}}{\memglodesc{The common name for the most widely used CNC programming language.}} {\memgloref{}}|memjustarg}{28}
+\glossaryentry{CAD@ {\memgloterm{CAD}}{\memglodesc{Computer Aided Design}} {\memgloref{}}|memjustarg}{28}
+\glossaryentry{STL@ {\memgloterm{STL}}{\memglodesc{Stereolithography file, also known as Standard Tessellation Language, and STL file is the common 3D model file format.}} {\memgloref{}}|memjustarg}{28}
+\glossaryentry{Baud Rate@ {\memgloterm{Baud Rate}}{\memglodesc{Refers to the speed at which the host controller communicates with the 3d Printer electronics.}} {\memgloref{}}|memjustarg}{31}
+\glossaryentry{Spool@ {\memgloterm{Spool}}{\memglodesc{Plastic Filament coiled and stored on a plastic reel. Preferred due to improved feeding and better mounting options.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{Filament@ {\memgloterm{Filament}}{\memglodesc{Plastic material in "string" like form, as is fed to the printer.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{ABS@ {\memgloterm{ABS}}{\memglodesc{Acrylonitrile Butadiene Styrene thermoplastic. Usually extrudes at 230C.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{PLA@ {\memgloterm{PLA}}{\memglodesc{Polylactic Acid is a corn-based biodegradable polymer. Usually extrudes at 185C.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{HDPE@ {\memgloterm{HDPE}}{\memglodesc{High Density Polyethylene.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{Polycarbonate@ {\memgloterm{Polycarbonate}}{\memglodesc{A strong and impact resistant thermoplastic. Usually extrudes at ~300C.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{HIPS@ {\memgloterm{HIPS}}{\memglodesc{High Impact Polystyrene.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{Laywoo-D3@ {\memgloterm{Laywoo-D3}}{\memglodesc{Wooden filament similar to PLA. Contains 40 percent recycled wood. Usually prints at ~180C- 210C. Color can be changed by varying the extrusion temperature.}} {\memgloref{}}|memjustarg}{88}
+\glossaryentry{Idler@ {\memgloterm{Idler}}{\memglodesc{Refers to parts using a bearing (usually a 608ZZ) to add tension in belts or to add pressure against a rolling surface.}} {\memgloref{}}|memjustarg}{92}
+\glossaryentry{RAMBo@ {\memgloterm{RAMBo}}{\memglodesc{[R]epRap [A)]duino-[M]ega compatible [M]other [Bo]ard. Designed by Joynnyr of Ultimachine.}} {\memgloref{}}|memjustarg}{100}
+\glossaryentry{3D Printer@ {\memgloterm{3D Printer}}{\memglodesc{Also referred to as additive manufacturing, is the process of fabricating objects from 3D model data, through the deposition of a material in accumulative layers.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Nozzle@ {\memgloterm{Nozzle}}{\memglodesc{The metal tip at the bottom of the hot end. It has a small hole where the plastic filament comes out of the printer.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Layer height@ {\memgloterm{Layer height}}{\memglodesc{The thickness of each individual deposited layer of the three dimensional model when cut with a slicing program.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Hot end@ {\memgloterm{Hot end}}{\memglodesc{The hot end is the whole part where the plastic melts, including the nozzle, heater block, thermistor, and heat sink. The Budaschnozzle is LulzBot's\textsuperscript  {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} hot end.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Threaded extension@ {\memgloterm{Threaded extension}}{\memglodesc{Used to separate the heater block and nozzle from the PEEK insulator. The plastic filament passes through the threaded extension into the melting chamber.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{PEEK@ {\memgloterm{PEEK}}{\memglodesc{Polyether ether ketone- an organic polymer used to insulate the hot end due to it's mechanical properties at elevated temperatures.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Heater block@ {\memgloterm{Heater block}}{\memglodesc{Machined from Aluminium, the heater block generates heat with a heater resistor and uses a thermistor to measure the temperature.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Thermistor@ {\memgloterm{Thermistor}}{\memglodesc{A special type of resistor that changes resistance based on temperature. It is used to measure temperature on the nozzle and the heated bed.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Heater resistor@ {\memgloterm{Heater resistor}}{\memglodesc{A special type of resistor that is used to apply heat in a small area.}} {\memgloref{}}|memjustarg}{102}
+\glossaryentry{Acetone@ {\memgloterm{Acetone}}{\memglodesc{A colorless, volatile, flammable liquid ketone, (CH3)2CO, used as a solvent for ABS.}} {\memgloref{}}|memjustarg}{103}
+\glossaryentry{PET@ {\memgloterm{PET}}{\memglodesc{Polyethylene terephthalate.}} {\memgloref{}}|memjustarg}{103}

@@ -1,0 +1,4 @@
+This file is too large for a GitHub repo (511 MB).
+Download: https://github.com/printermuseum/lulzbot/releases/tag/large-files
+File name there: LulzBot_TAZ-User_Manual-source.tar.bz2
+sha256: 8e922c7a6dca6262c99fa11f42f8612b83be3a812c73b094ac93437ea1813f84

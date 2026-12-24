@@ -1,0 +1,129 @@
+\select@language {english}
+\contentsline {chapter}{\emph {WARNINGS}\\ {Safety Information}}{ix}
+\contentsline {section}{Read Me First!}{x}
+\contentsline {section}{Hazards and Warnings}{x}
+\contentsline {subsection}{\leavevmode {\color {red}Electric Shock Hazard}}{x}
+\contentsline {subsection}{\leavevmode {\color {red}Burn Hazard}}{x}
+\contentsline {subsection}{\leavevmode {\color {red}Fire Hazard}}{x}
+\contentsline {subsection}{\leavevmode {\color {red}Pinch Hazard}}{x}
+\contentsline {subsection}{\leavevmode {\color {red}Static Charge}}{xi}
+\contentsline {subsection}{\leavevmode {\color {red}Age Warning}}{xi}
+\contentsline {chapter}{\chapternumberline {1}\emph {Setup Your Printer}}{13}
+\contentsline {chapter}{\chapternumberline {2}\emph {3D Printer Software}}{27}
+\contentsline {section}{\numberline {2.1}Software Overview}{28}
+\contentsline {section}{\numberline {2.2}Drivers}{28}
+\contentsline {section}{\numberline {2.3}Slic3r}{28}
+\contentsline {subsection}{Loading Configurations}{29}
+\contentsline {subsection}{Loading STL files}{30}
+\contentsline {subsection}{Export Gcode files}{30}
+\contentsline {subsection}{More on Slic3r}{30}
+\contentsline {section}{\numberline {2.4}Printrun}{30}
+\contentsline {subsection}{Connecting the Printer}{31}
+\contentsline {subsection}{Printer Controls}{32}
+\contentsline {subsection}{Loading Print Files}{34}
+\contentsline {section}{\numberline {2.5}CAD and 3D Modeling Software}{35}
+\contentsline {subsection}{FreeCAD}{35}
+\contentsline {subsection}{Blender}{35}
+\contentsline {subsection}{Shapesmith}{35}
+\contentsline {subsection}{OpenSCAD}{36}
+\contentsline {chapter}{\chapternumberline {3}\emph {Slic3r in Depth}}{37}
+\contentsline {section}{\numberline {3.1}Intro}{38}
+\contentsline {subsection}{Overview}{38}
+\contentsline {subsection}{Goals \& Philosophy}{38}
+\contentsline {subsection}{Donating}{38}
+\contentsline {section}{\numberline {3.2}Getting Slic3r}{38}
+\contentsline {subsection}{Downloading}{39}
+\contentsline {subsubsection}{Source}{39}
+\contentsline {subsubsection}{Manual}{39}
+\contentsline {subsection}{Installing}{39}
+\contentsline {subsubsection}{GNU/Linux}{39}
+\contentsline {subsubsection}{Windows}{39}
+\contentsline {subsubsection}{Mac OS X}{40}
+\contentsline {section}{\numberline {3.3}First Slice}{40}
+\contentsline {subsection}{Configuration Wizard}{40}
+\contentsline {subsubsection}{1. Firmware Type}{42}
+\contentsline {subsubsection}{2. Bed Size}{43}
+\contentsline {subsubsection}{3. Nozzle Diameter}{44}
+\contentsline {subsubsection}{4. Filament Diameter}{45}
+\contentsline {subsubsection}{5. Extrusion Temperature}{46}
+\contentsline {subsubsection}{6. Bed Temperature}{47}
+\contentsline {subsection}{The Important First Layer}{48}
+\contentsline {paragraph}{Level bed.}{48}
+\contentsline {paragraph}{Higher temperature.}{48}
+\contentsline {paragraph}{Lower speeds.}{49}
+\contentsline {paragraph}{Correctly calibrated extrusion rates.}{49}
+\contentsline {paragraph}{First layer height.}{49}
+\contentsline {paragraph}{Wider extrusion width.}{49}
+\contentsline {paragraph}{Bed material.}{49}
+\contentsline {paragraph}{No cooling.}{50}
+\contentsline {subsection}{Simple Mode}{50}
+\contentsline {subsubsection}{Print Settings}{50}
+\contentsline {paragraph}{General.}{50}
+\contentsline {paragraph}{Infill.}{52}
+\contentsline {paragraph}{Support material.}{53}
+\contentsline {paragraph}{Speed.}{54}
+\contentsline {paragraph}{Brim.}{54}
+\contentsline {paragraph}{Sequential printing.}{54}
+\contentsline {subsubsection}{Filament Settings}{55}
+\contentsline {paragraph}{Filament.}{55}
+\contentsline {paragraph}{Temperature.}{56}
+\contentsline {subsubsection}{Printer Settings}{56}
+\contentsline {paragraph}{Size and coordinates.}{57}
+\contentsline {paragraph}{Firmware.}{58}
+\contentsline {paragraph}{Extruder.}{58}
+\contentsline {paragraph}{Retraction.}{58}
+\contentsline {paragraph}{Start, End and Layer Chance G-codes.}{58}
+\contentsline {subsection}{Working with Models}{59}
+\contentsline {subsubsection}{Model Formats}{59}
+\contentsline {subsubsection}{Finding Models}{60}
+\contentsline {subsubsection}{Working with Plater}{61}
+\contentsline {subsubsection}{Cleaning STLs}{64}
+\contentsline {paragraph}{FreeCAD}{64}
+\contentsline {subsection}{First Print}{66}
+\contentsline {section}{\numberline {3.4}Expert Mode}{66}
+\contentsline {subsection}{Speed}{66}
+\contentsline {subsection}{Infill Patterns and Density}{68}
+\contentsline {subsection}{Infill Optimization}{73}
+\contentsline {subsection}{Fighting Ooze}{74}
+\contentsline {subsection}{Skirt}{76}
+\contentsline {subsection}{Cooling}{77}
+\contentsline {subsubsection}{Fans}{78}
+\contentsline {subsubsection}{Slowing Down}{78}
+\contentsline {subsubsection}{Configuring}{78}
+\contentsline {subsection}{Support Material}{80}
+\contentsline {section}{\numberline {3.5}Configuration Organization}{82}
+\contentsline {subsection}{Exporting and Importing Configuration}{82}
+\contentsline {subsection}{Profiles}{83}
+\contentsline {subsubsection}{Creating Profiles}{83}
+\contentsline {section}{\numberline {3.6}The Cutting Edge of Slicer}{84}
+\contentsline {subsection}{Building from Source}{84}
+\contentsline {chapter}{\chapternumberline {4}\emph {Loading Print Material}}{87}
+\contentsline {chapter}{\chapternumberline {5}\emph {Your First 3D Print}}{91}
+\contentsline {section}{\numberline {5.1}Set Temperature}{92}
+\contentsline {section}{\numberline {5.2}Inserting Filament Into the Extruder}{92}
+\contentsline {section}{\numberline {5.3}Home Printer}{93}
+\contentsline {section}{\numberline {5.4}Z Print Height}{95}
+\contentsline {section}{\numberline {5.5}Remove Part}{96}
+\contentsline {chapter}{\chapternumberline {6}\emph {Maintaining Your 3D Printer}}{97}
+\contentsline {section}{\numberline {6.1}Overview}{98}
+\contentsline {section}{\numberline {6.2}Smooth Rods}{98}
+\contentsline {section}{\numberline {6.3}PET Sheets}{98}
+\contentsline {section}{\numberline {6.4}Hobbed Bolt}{99}
+\contentsline {section}{\numberline {6.5}Software}{99}
+\contentsline {section}{\numberline {6.6}Belts}{99}
+\contentsline {section}{\numberline {6.7}Hot End}{100}
+\contentsline {section}{\numberline {6.8}Electronics}{100}
+\contentsline {chapter}{\chapternumberline {7}\emph {Advanced Usage}}{101}
+\contentsline {section}{\numberline {7.1}Intro}{102}
+\contentsline {section}{\numberline {7.2}Changing nozzles}{102}
+\contentsline {section}{\numberline {7.3}ABS/Acetone Glue}{103}
+\contentsline {chapter}{\chapternumberline {8}\emph {Hardware and Software Source Code}}{105}
+\contentsline {chapter}{\chapternumberline {9}\emph {3D Printer Support}}{107}
+\contentsline {section}{\numberline {9.1}LulzBot}{108}
+\contentsline {section}{\numberline {9.2}Community}{108}
+\contentsline {chapter}{\chapternumberline {10}\emph {Contact Information}}{109}
+\contentsline {section}{\numberline {10.1}Support}{110}
+\contentsline {section}{\numberline {10.2}Sales}{110}
+\contentsline {section}{\numberline {10.3}Websites}{110}
+\contentsline {chapter}{Index}{111}
+\contentsline {chapter}{Glossary}{115}
